@@ -11,6 +11,7 @@ from routes.quiz import quiz_bp
 from dotenv import load_dotenv
 from flask import send_from_directory
 from routes.payment import payment_bp
+import os
 
 load_dotenv()   # Loads DATABASE_URL from .env (ignored on Render)
 
@@ -25,17 +26,17 @@ app.register_blueprint(webinar_bp)
 app.register_blueprint(certificate_bp)
 app.register_blueprint(payment_bp)
 
+csrf = CSRFProtect(app)
+
 app.config.update(
     SESSION_COOKIE_HTTPONLY=True,
     SESSION_COOKIE_SAMESITE="Lax",
-    SESSION_COOKIE_SECURE=True
+    SESSION_COOKIE_SECURE=os.getenv("FLASK_ENV") == "production"
 )
-
-csrf = CSRFProtect(app)
 
 @app.before_request
 def redirect_non_www():
-    if request.host == 'secretsinthestains.in':
+   if request.host == 'secretsinthestains.in':
         return redirect(
             request.url.replace(
                 'https://secretsinthestains.in',
@@ -44,6 +45,7 @@ def redirect_non_www():
             code=301
         )
 
+
 # Prevent browser caching
 @app.after_request
 def add_no_cache_headers(response):
@@ -51,6 +53,7 @@ def add_no_cache_headers(response):
     response.headers["Pragma"] = "no-cache"
     response.headers["Expires"] = "0"
     return response
+
 
 @app.route('/sitemap.xml')
 def sitemap():
