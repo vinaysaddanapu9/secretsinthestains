@@ -112,7 +112,7 @@ def logout():
 def home():
     return render_template("index.html")
 
-@app.route("/programs")
+@app.route("/cuet")
 def programs():
     return render_template("cuet.html")
 
