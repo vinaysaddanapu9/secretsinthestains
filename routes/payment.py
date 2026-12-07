@@ -37,7 +37,7 @@ client = razorpay.Client(
 # Do NOT accept amount from frontend.
 # ============================================================
 
-WEBINAR_AMOUNT = 39
+WEBINAR_AMOUNT = 99
 CURRENCY = "INR"
 
 
