@@ -114,7 +114,7 @@ def home():
 
 @app.route("/programs")
 def programs():
-    return render_template("programs.html")
+    return render_template("cuet.html")
 
 @app.route("/blogs")
 def blogs():
