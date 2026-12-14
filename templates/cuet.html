@@ -4,90 +4,550 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Secrets in the Stains | CUET PG 2027</title>
-  <script src="https://cdn.tailwindcss.com"></script>
-</head>
-<body class="bg-slate-950 text-white">
 
-  <header class="px-6 py-5 border-b border-slate-800">
-    <h1 class="text-2xl font-bold">Secrets in the Stains</h1>
-    <p class="text-slate-400">CUET PG 2027 | M.Sc. Forensic Science</p>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#4b000f",
+                        secondary: "#7a0018",
+                        midnight: "#080D19",
+                        wine: "#800020",
+                        gold: "#D6AD60"
+                    },
+                    fontFamily: {
+                        display: ["Georgia", "serif"]
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        html { scroll-behavior: smooth; }
+        body { background: #080D19; }
+        .hero-bg {
+            background:
+                radial-gradient(circle at 80% 20%, rgba(128, 0, 32, .28), transparent 34%),
+                linear-gradient(135deg, #080D19 0%, #111827 55%, #080D19 100%);
+        }
+        .glass {
+            background: rgba(255,255,255,.045);
+            border: 1px solid rgba(255,255,255,.12);
+            backdrop-filter: blur(18px);
+        }
+        .gold-text {
+            background: linear-gradient(90deg, #D6AD60, #F4D99A);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        .gold-line { background: linear-gradient(90deg, transparent, #D6AD60, transparent); }
+        .field:focus {
+            outline: none;
+            border-color: #800020;
+            box-shadow: 0 0 0 3px rgba(128,0,32,.12);
+        }
+    </style>
+</head>
+
+<body class="bg-midnight text-white">
+
+  <!-- NAVBAR -->
+  <header class="sticky top-0 z-50 bg-[#080D19]/90 backdrop-blur-xl border-b border-white/10">
+    <nav class="max-w-7xl mx-auto px-5 lg:px-8 h-20 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3">
+        <div class="w-11 h-11 rounded-xl bg-wine flex items-center justify-center border border-gold/40">
+          <span class="text-gold font-display text-2xl font-bold">S</span>
+        </div>
+        <div>
+          <h1 class="font-bold text-lg tracking-wide">Secrets in the Stains</h1>
+          <p class="text-[10px] tracking-[3px] text-gold uppercase">Forensic Science Academy</p>
+        </div>
+      </a>
+
+      <div class="hidden md:flex items-center gap-8 text-sm text-slate-300">
+        <a href="#about" class="hover:text-gold transition">About</a>
+        <a href="#features" class="hover:text-gold transition">Why Choose Us</a>
+        <a href="#register" class="hover:text-gold transition">Registration</a>
+      </div>
+
+      <a href="#register"
+        class="bg-wine hover:bg-[#a00029] border border-white/10 px-5 py-3 rounded-lg text-sm font-bold transition">
+        Enroll Now →
+      </a>
+    </nav>
   </header>
 
-  <main class="max-w-5xl mx-auto px-6 py-16">
-    <section class="text-center mb-16">
-      <p class="text-amber-400 font-semibold mb-4">ADMISSIONS OPEN</p>
-      <h2 class="text-4xl md:text-6xl font-bold mb-6">
-        Crack CUET PG 2027 with Confidence
+  <!-- HERO -->
+  <section class="hero-bg relative overflow-hidden">
+    <div class="absolute inset-0 opacity-[0.07]"
+      style="background-image:radial-gradient(#D6AD60 1px,transparent 1px);background-size:32px 32px">
+    </div>
+
+    <div class="relative max-w-7xl mx-auto px-5 lg:px-8 py-24 lg:py-32 grid lg:grid-cols-2 gap-16 items-center">
+
+      <div>
+        <div class="inline-flex items-center gap-2 border border-gold/30 bg-gold/10 rounded-full px-4 py-2 mb-8">
+          <span class="w-2 h-2 rounded-full bg-gold animate-pulse"></span>
+          <span class="text-gold text-xs font-bold tracking-[2px]">ADMISSIONS OPEN · 2027</span>
+        </div>
+
+        <p class="text-slate-400 uppercase tracking-[4px] text-xs font-semibold mb-5">
+          Your Journey into Forensic Science Begins Here
+        </p>
+
+        <h2 class="font-display text-5xl sm:text-6xl lg:text-7xl leading-[1.12] font-bold mb-7">
+          Crack CUET PG
+          <span class="gold-text block">2027</span>
+          With Confidence.
+        </h2>
+
+        <p class="text-slate-300 text-lg leading-8 max-w-xl mb-9">
+          Turn your ambition into achievement. Prepare for M.Sc. Forensic Science with structured learning, expert guidance and focused practice.
+        </p>
+
+        <div class="flex flex-wrap gap-4">
+          <a href="#register"
+            class="bg-wine hover:bg-[#a00029] px-8 py-4 rounded-xl font-bold shadow-lg shadow-wine/30 transition">
+            Start Your Registration →
+          </a>
+          <a href="#about"
+            class="border border-white/20 hover:border-gold text-white px-8 py-4 rounded-xl font-semibold transition">
+            Explore Course
+          </a>
+        </div>
+
+        <div class="flex flex-wrap gap-8 mt-12 pt-8 border-t border-white/10">
+          <div>
+            <p class="text-gold font-bold text-2xl">3 Months</p>
+            <p class="text-slate-500 text-sm mt-1">Focused Preparation</p>
+          </div>
+          <div>
+            <p class="text-gold font-bold text-2xl">2027</p>
+            <p class="text-slate-500 text-sm mt-1">CUET PG Target</p>
+          </div>
+          <div>
+            <p class="text-gold font-bold text-2xl">M.Sc.</p>
+            <p class="text-slate-500 text-sm mt-1">Forensic Science</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- HERO VISUAL -->
+      <div class="relative max-w-lg mx-auto w-full">
+        <div class="absolute -inset-5 bg-wine/20 blur-3xl rounded-full"></div>
+
+        <div class="relative glass rounded-3xl p-7 sm:p-10">
+          <div class="flex justify-between items-center mb-10">
+            <span class="text-xs text-gold tracking-[3px] uppercase">The Science of Truth</span>
+            <span class="text-2xl">✦</span>
+          </div>
+
+          <div class="text-center py-8">
+            <div class="w-28 h-28 mx-auto rounded-full border border-gold/50 bg-wine/20 flex items-center justify-center mb-7">
+              <span class="font-display text-6xl gold-text">S</span>
+            </div>
+            <h3 class="font-display text-3xl font-bold mb-3">Think Like a Scientist.</h3>
+            <p class="text-slate-400 text-sm leading-7">
+              Observe. Analyse. Investigate. Discover the truth through science.
+            </p>
+          </div>
+
+          <div class="gold-line h-px w-full my-7 opacity-60"></div>
+
+          <div class="grid grid-cols-2 gap-4">
+            <div class="bg-white/5 rounded-xl p-4">
+              <p class="text-gold text-sm font-bold mb-1">01</p>
+              <p class="text-sm font-semibold">Learn</p>
+              <p class="text-xs text-slate-500 mt-1">Build strong concepts</p>
+            </div>
+            <div class="bg-white/5 rounded-xl p-4">
+              <p class="text-gold text-sm font-bold mb-1">02</p>
+              <p class="text-sm font-semibold">Practice</p>
+              <p class="text-xs text-slate-500 mt-1">Improve your accuracy</p>
+            </div>
+            <div class="bg-white/5 rounded-xl p-4">
+              <p class="text-gold text-sm font-bold mb-1">03</p>
+              <p class="text-sm font-semibold">Revise</p>
+              <p class="text-xs text-slate-500 mt-1">Strengthen your knowledge</p>
+            </div>
+            <div class="bg-white/5 rounded-xl p-4">
+              <p class="text-gold text-sm font-bold mb-1">04</p>
+              <p class="text-sm font-semibold">Achieve</p>
+              <p class="text-xs text-slate-500 mt-1">Move towards your goal</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="bg-[#0D1423] py-20">
+    <div class="max-w-7xl mx-auto px-5 lg:px-8 text-center">
+      <p class="text-gold uppercase tracking-[3px] text-xs font-bold mb-4">Your Preparation Starts Here</p>
+      <h2 class="font-display text-4xl sm:text-5xl font-bold mb-5">
+        Prepare Smarter. <span class="gold-text">Aim Higher.</span>
       </h2>
-      <p class="text-slate-300 text-lg mb-8">
-        Prepare for M.Sc. Forensic Science with structured coaching,
-        expert guidance and focused practice.
-      </p>
-      <a href="#register"
-         class="inline-block bg-[#800000] text-white font-bold px-8 py-4 rounded-xl">
-        Register Now
-      </a>
-    </section>
-
-    <section class="grid md:grid-cols-3 gap-5 mb-16">
-      <div class="bg-slate-900 p-6 rounded-xl">
-        <h3 class="font-bold text-xl mb-2">3 Months</h3>
-        <p class="text-slate-400">Focused preparation</p>
-      </div>
-      <div class="bg-slate-900 p-6 rounded-xl">
-        <h3 class="font-bold text-xl mb-2">CUET PG 2027</h3>
-        <p class="text-slate-400">M.Sc. Forensic Science</p>
-      </div>
-      <div class="bg-slate-900 p-6 rounded-xl">
-        <h3 class="font-bold text-xl mb-2">Expert Guidance</h3>
-        <p class="text-slate-400">Structured learning and practice</p>
-      </div>
-    </section>
-
-    <section id="register" class="max-w-2xl mx-auto bg-white text-slate-900 p-8 rounded-2xl">
-      <h2 class="text-3xl font-bold mb-3">Student Registration</h2>
-      <p class="text-slate-600 mb-6">
-        Complete your details to proceed with registration.
+      <p class="text-slate-400 max-w-2xl mx-auto leading-7 mb-14">
+        A focused preparation programme designed for aspiring M.Sc. Forensic Science students appearing for CUET PG 2027.
       </p>
 
-      <form id="registrationForm" class="space-y-4">
-        <input name="full_name" required placeholder="Full Name"
-          class="w-full border p-3 rounded-lg">
+      <div class="grid md:grid-cols-3 gap-6 text-left">
+        <div class="glass rounded-2xl p-8 hover:border-gold/40 transition">
+          <div class="text-3xl mb-6">📚</div>
+          <h3 class="font-bold text-xl mb-3">Structured Learning</h3>
+          <p class="text-slate-400 text-sm leading-7">Follow an organised preparation plan to build conceptual clarity and subject knowledge.</p>
+        </div>
+        <div class="glass rounded-2xl p-8 hover:border-gold/40 transition">
+          <div class="text-3xl mb-6">🎯</div>
+          <h3 class="font-bold text-xl mb-3">Focused Practice</h3>
+          <p class="text-slate-400 text-sm leading-7">Strengthen your preparation with targeted practice and exam-oriented learning.</p>
+        </div>
+        <div class="glass rounded-2xl p-8 hover:border-gold/40 transition">
+          <div class="text-3xl mb-6">🏆</div>
+          <h3 class="font-bold text-xl mb-3">Expert Guidance</h3>
+          <p class="text-slate-400 text-sm leading-7">Get guidance and direction throughout your CUET PG preparation journey.</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
-        <input name="phone" required type="tel" placeholder="Mobile Number"
-          class="w-full border p-3 rounded-lg">
+  <!-- COURSE HIGHLIGHTS -->
+  <section id="features" class="py-20 hero-bg">
+    <div class="max-w-7xl mx-auto px-5 lg:px-8">
+      <div class="text-center mb-14">
+        <p class="text-gold uppercase tracking-[3px] text-xs font-bold mb-4">The Programme</p>
+        <h2 class="font-display text-4xl sm:text-5xl font-bold">Everything You Need to <span class="gold-text">Get Started</span></h2>
+      </div>
 
-        <input name="email" required type="email" placeholder="Email Address"
-          class="w-full border p-3 rounded-lg">
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div class="border-l-2 border-gold bg-white/5 p-6 rounded-r-xl">
+          <p class="text-3xl font-bold text-gold mb-3">03</p>
+          <h3 class="font-bold mb-2">Months</h3>
+          <p class="text-sm text-slate-400">Focused preparation programme</p>
+        </div>
+        <div class="border-l-2 border-gold bg-white/5 p-6 rounded-r-xl">
+          <p class="text-3xl font-bold text-gold mb-3">PG</p>
+          <h3 class="font-bold mb-2">CUET 2027</h3>
+          <p class="text-sm text-slate-400">Targeted entrance examination</p>
+        </div>
+        <div class="border-l-2 border-gold bg-white/5 p-6 rounded-r-xl">
+          <p class="text-3xl font-bold text-gold mb-3">M.Sc.</p>
+          <h3 class="font-bold mb-2">Forensic Science</h3>
+          <p class="text-sm text-slate-400">Your desired academic programme</p>
+        </div>
+        <div class="border-l-2 border-gold bg-white/5 p-6 rounded-r-xl">
+          <p class="text-3xl font-bold text-gold mb-3">01</p>
+          <h3 class="font-bold mb-2">Your Goal</h3>
+          <p class="text-sm text-slate-400">Prepare with clarity and confidence</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
-        <input name="qualification" required placeholder="Current Qualification"
-          class="w-full border p-3 rounded-lg">
+  <!-- REGISTRATION -->
+  <section id="register" class="bg-[#0D1423] py-24">
+    <div class="max-w-7xl mx-auto px-5 lg:px-8">
+      <div class="grid lg:grid-cols-5 gap-12 items-start">
 
-        <input name="college" placeholder="College / University"
-          class="w-full border p-3 rounded-lg">
+        <div class="lg:col-span-2 pt-5">
+          <p class="text-gold uppercase tracking-[3px] text-xs font-bold mb-5">Admissions Open</p>
+          <h2 class="font-display text-4xl sm:text-5xl font-bold leading-tight mb-7">
+            Take the First Step Towards Your <span class="gold-text">Dream.</span>
+          </h2>
+          <p class="text-slate-400 leading-8 mb-10">
+            Your journey into forensic science begins with one decision. Complete the registration form to secure your place in our CUET PG 2027 preparation programme.
+          </p>
 
-        <input name="state" required placeholder="State"
-          class="w-full border p-3 rounded-lg">
+          <div class="space-y-6">
+            <div class="flex gap-4 items-center">
+              <div class="w-11 h-11 rounded-xl bg-wine/30 flex items-center justify-center text-gold">✓</div>
+              <div>
+                <p class="font-semibold">Simple Registration</p>
+                <p class="text-xs text-slate-500 mt-1">Quick and easy application process</p>
+              </div>
+            </div>
+            <div class="flex gap-4 items-center">
+              <div class="w-11 h-11 rounded-xl bg-wine/30 flex items-center justify-center text-gold">✓</div>
+              <div>
+                <p class="font-semibold">Focused Preparation</p>
+                <p class="text-xs text-slate-500 mt-1">A structured learning journey</p>
+              </div>
+            </div>
+            <div class="flex gap-4 items-center">
+              <div class="w-11 h-11 rounded-xl bg-wine/30 flex items-center justify-center text-gold">✓</div>
+              <div>
+                <p class="font-semibold">Dedicated Guidance</p>
+                <p class="text-xs text-slate-500 mt-1">Support throughout preparation</p>
+              </div>
+            </div>
+          </div>
+        </div>
 
-        <textarea name="message" placeholder="Any questions?"
-          class="w-full border p-3 rounded-lg"></textarea>
+        <!-- FORM CARD -->
+        <div class="lg:col-span-3 bg-white text-slate-900 rounded-3xl shadow-2xl overflow-hidden">
+          <div class="bg-wine px-8 py-7 text-white">
+            <p class="text-gold text-xs uppercase tracking-[3px] font-bold mb-2">CUET PG 2027</p>
+            <h3 class="font-display text-3xl font-bold">Student Registration</h3>
+            <p class="text-white/70 text-sm mt-2">Fill in your details to continue.</p>
+          </div>
 
-        <label class="flex gap-2 text-sm">
-          <input type="checkbox" required>
-          I agree to submit my details for CUET PG 2027 registration.
-        </label>
+          <div class="p-7 sm:p-9">
+            <form id="registrationForm" class="space-y-5" action="/api/cuet/register" method="POST">
 
-        <button type="submit"
-          class="w-full bg-[#800000] text-white py-4 rounded-lg font-bold">
-          Proceed to Payment – ₹2,499
-        </button>
-      </form>
-    </section>
-  </main>
+              <div>
+                <label class="block text-sm font-semibold mb-2">Full Name *</label>
+                <input name="full_name" type="text" required
+                  placeholder="Enter your full name"
+                  class="field w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3.5 text-sm transition">
+              </div>
 
-  <footer class="text-center text-slate-400 py-8">
-    © 2026 Secrets in the Stains. All rights reserved.
+              <div class="grid sm:grid-cols-2 gap-5">
+                <div>
+                  <label class="block text-sm font-semibold mb-2">Mobile Number *</label>
+                  <input name="phone" type="tel" required
+                    pattern="[0-9]{10}" maxlength="10"
+                    placeholder="10-digit mobile number"
+                    class="field w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3.5 text-sm transition">
+                </div>
+                <div>
+                  <label class="block text-sm font-semibold mb-2">Email Address *</label>
+                  <input name="email" type="email" required
+                    placeholder="your@email.com"
+                    class="field w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3.5 text-sm transition">
+                </div>
+              </div>
+
+              <div>
+                <label class="block text-sm font-semibold mb-2">Current Qualification *</label>
+                <input name="qualification" required type="text"
+                  placeholder="e.g. B.Sc. Forensic Science"
+                  class="field w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3.5 text-sm transition">
+              </div>
+
+              <div>
+                <label class="block text-sm font-semibold mb-2">College / University</label>
+                <input name="college" type="text"
+                  placeholder="Enter college or university name"
+                  class="field w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3.5 text-sm transition">
+              </div>
+
+              <div>
+                <label class="block text-sm font-semibold mb-2">State *</label>
+                <input name="state" type="text" required
+                  placeholder="Enter your state"
+                  class="field w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3.5 text-sm transition">
+              </div>
+
+              <div>
+                <label class="block text-sm font-semibold mb-2">Any Questions? (Optional)</label>
+                <textarea name="message" rows="3"
+                  placeholder="Write your questions here..."
+                  class="field w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3.5 text-sm transition resize-none"></textarea>
+              </div>
+
+              <label class="flex gap-3 items-start text-xs text-slate-500 leading-5">
+                <input type="checkbox" name="consent" required class="mt-1 accent-[#800020]">
+                <span>I agree to submit my personal details for CUET PG 2027 registration and allow the academy to contact me regarding the programme.</span>
+              </label>
+
+              <div class="bg-amber-50 border border-amber-200 rounded-xl p-4 flex items-center justify-between">
+                <div>
+                  <p class="text-xs text-slate-500 font-semibold uppercase tracking-wider">Registration Fee</p>
+                  <p class="text-xs text-slate-500 mt-1">CUET PG 2027 Programme</p>
+                </div>
+                <p class="text-3xl font-extrabold text-wine">₹2,499</p>
+              </div>
+
+              <button type="submit"
+                class="w-full bg-wine hover:bg-[#a00029] text-white py-4 rounded-xl font-bold text-base shadow-lg shadow-wine/20 transition duration-300">
+                Proceed to Payment →
+              </button>
+
+              <div id="paymentStatus" role="status" aria-live="polite"
+                   class="hidden mt-4 rounded-xl px-4 py-3 text-sm"></div>
+
+              <p class="text-center text-xs text-slate-400">
+                Your details will be used for registration purposes.
+              </p>
+
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-[#060A12] border-t border-white/10 py-10">
+    <div class="max-w-7xl mx-auto px-5 lg:px-8">
+      <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+        <div class="text-center md:text-left">
+          <h3 class="font-display text-2xl font-bold">Secrets in the Stains</h3>
+          <p class="text-xs text-slate-500 mt-2">CUET PG 2027 | M.Sc. Forensic Science</p>
+        </div>
+        <p class="text-xs text-slate-500 text-center">
+          © 2026 Secrets in the Stains. All rights reserved.
+        </p>
+      </div>
+    </div>
   </footer>
+
+  <script>
+    const registrationForm = document.getElementById("registrationForm");
+    const submitButton = registrationForm.querySelector('button[type="submit"]');
+    const paymentStatus = document.getElementById("paymentStatus");
+
+    function showStatus(message, type = "info") {
+      paymentStatus.textContent = message;
+      paymentStatus.className = "mt-4 rounded-xl px-4 py-3 text-sm " +
+        (type === "error"
+          ? "bg-red-50 text-red-700 border border-red-200"
+          : type === "success"
+            ? "bg-green-50 text-green-700 border border-green-200"
+            : "bg-blue-50 text-blue-700 border border-blue-200");
+      paymentStatus.classList.remove("hidden");
+    }
+
+    function setLoading(isLoading) {
+      submitButton.disabled = isLoading;
+      submitButton.textContent = isLoading ? "Please wait..." : "Proceed to Payment →";
+      submitButton.classList.toggle("opacity-60", isLoading);
+      submitButton.classList.toggle("cursor-not-allowed", isLoading);
+    }
+
+    async function readJsonResponse(response) {
+      const data = await response.json().catch(() => ({}));
+      if (!response.ok || data.success === false) {
+        throw new Error(data.message || "Something went wrong. Please try again.");
+      }
+      return data;
+    }
+
+    registrationForm.addEventListener("submit", async function (event) {
+      event.preventDefault();
+
+      if (!registrationForm.reportValidity()) return;
+
+      if (typeof Razorpay === "undefined") {
+        showStatus("Payment service could not be loaded. Please refresh and try again.", "error");
+        return;
+      }
+
+      setLoading(true);
+      paymentStatus.classList.add("hidden");
+
+      try {
+        const formData = new FormData(registrationForm);
+        const payload = {
+          full_name: formData.get("full_name").trim(),
+          phone: formData.get("phone").trim(),
+          email: formData.get("email").trim(),
+          qualification: formData.get("qualification").trim(),
+          college: formData.get("college").trim(),
+          state: formData.get("state").trim(),
+          message: formData.get("message").trim()
+        };
+
+        // Create the registration and Razorpay order in Flask.
+        const registerResponse = await fetch("/api/cuet/register", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(payload)
+        });
+
+        const registration = await readJsonResponse(registerResponse);
+
+        if (!registration.order_id || !registration.razorpay_key ||
+            !registration.registration_id) {
+          throw new Error("The server response is missing payment details. Please contact support.");
+        }
+
+        const options = {
+          key: registration.razorpay_key,
+          amount: registration.amount || 249900,
+          currency: registration.currency || "INR",
+          name: "Secrets in the Stains",
+          description: "CUET PG 2027 – M.Sc. Forensic Science",
+          order_id: registration.order_id,
+          prefill: {
+            name: payload.full_name,
+            email: payload.email,
+            contact: payload.phone
+          },
+          notes: {
+            registration_id: String(registration.registration_id),
+            course: "CUET_PG_2027"
+          },
+          theme: { color: "#800020" },
+          modal: {
+            ondismiss: function () {
+              setLoading(false);
+              showStatus("Payment was not completed. You can try again using the form.", "error");
+            }
+          },
+          handler: async function (paymentResponse) {
+            try {
+              showStatus("Payment received. Verifying your transaction...", "info");
+
+              const verifyResponse = await fetch("/api/cuet/verify-payment", {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({
+                  registration_id: registration.registration_id,
+                  razorpay_payment_id: paymentResponse.razorpay_payment_id,
+                  razorpay_order_id: paymentResponse.razorpay_order_id,
+                  razorpay_signature: paymentResponse.razorpay_signature
+                })
+              });
+
+              const verification = await readJsonResponse(verifyResponse);
+
+              if (verification.payment_status !== "PAID") {
+                throw new Error(verification.message || "Payment verification is pending.");
+              }
+
+              showStatus(
+                verification.message || "Registration completed and payment verified successfully. Your registration ID is " +
+                (verification.registration_id || registration.registration_id) + ".",
+                "success"
+              );
+              registrationForm.reset();
+            } catch (verificationError) {
+              showStatus(
+                verificationError.message +
+                " If money was deducted, please contact the academy with your Razorpay payment ID: " +
+                paymentResponse.razorpay_payment_id,
+                "error"
+              );
+            } finally {
+              setLoading(false);
+            }
+          }
+        };
+
+        const checkout = new Razorpay(options);
+        checkout.on("payment.failed", function (response) {
+          const reason = response.error && response.error.description
+            ? response.error.description
+            : "Payment failed. Please try again.";
+          showStatus(reason, "error");
+          setLoading(false);
+        });
+        checkout.open();
+
+      } catch (error) {
+        showStatus(error.message || "Unable to start registration. Please try again.", "error");
+        setLoading(false);
+      }
+    });
+  </script>
 
 </body>
 </html>
